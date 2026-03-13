@@ -1,0 +1,5 @@
+{
+  "name": "LedgerFlow: Smart Bookkeeping",
+  "description": "A professional bookkeeping application that syncs directly with your Google Sheets for seamless financial tracking.",
+  "requestFramePermissions": []
+}
